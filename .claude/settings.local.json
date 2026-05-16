@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/opt/homebrew/bin/brew --version)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//Users/t.mba4/.nvm/versions/node/**)",
+      "Read(//Users/t.mba4/.volta/bin/**)",
+      "Read(//Users/t.mba4/**)"
+    ]
+  }
+}
